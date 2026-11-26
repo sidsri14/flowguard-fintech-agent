@@ -1,0 +1,30 @@
+{
+  "name": "flowguard-fintech-agent",
+  "version": "1.0.0",
+  "description": "Autonomous Multi-Agent SEPA & Fintech Orchestration Engine built with @mozaik-ai/core",
+  "main": "src/main.ts",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "test": "tsx --test test/flowguard.test.ts"
+  },
+  "keywords": [
+    "mozaik",
+    "multi-agent",
+    "sepa",
+    "fintech",
+    "compliance",
+    "iso13616"
+  ],
+  "author": "Siddharth Srivastava",
+  "license": "MIT",
+  "dependencies": {
+    "@mozaik-ai/core": "6.0.0",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "tsx": "^4.23.13",
+    "typescript": "^7.0.2"
+  }
+}
